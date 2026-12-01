@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Network | **None.** No requests, telemetry, analytics, self-updates or remote fonts and images. |
-| Notes | Read to draw code blocks, headings and Canvas styles. Changed only when you run an insert tool or choose a Canvas style. |
-| Files written | Its own `data.json`, and `vxShape` / `vxLine` fields in a `.canvas` file you style. |
+| Notes | Read to draw headings and Canvas styles, and to list recent notes and open tasks on the home screen. Their text changes only when you set a task status or add or style something on a Canvas. |
+| Files | Creates the notes and folders you ask for. Names pasted screenshots after their note and moves a moved note's own pictures with it (both can be switched off). Saves its own `data.json`, `vxShape` / `vxLine` and similar fields in `.canvas` files you style, and the Daily notes folder setting when you rename that folder. |
 | Clipboard | Written only when you ask to copy. Never read. |
 | Device storage | Obsidian's local storage, for settings you keep on one device. |
 | Code execution | No `eval`, no HTML injection, no other programs. On desktop, Electron's clipboard is the fallback if the browser clipboard refuses. |
